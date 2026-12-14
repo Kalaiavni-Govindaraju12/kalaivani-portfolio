@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" data-mood="forest">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kalaivani G | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Kalaivani G, Full Stack Developer working with React.js, Angular, Node.js, Express.js and MongoDB.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Inter:wght@400;500;600;800&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h13v17H7a2 2 0 0 1-2-2zM5 18h13M9 8h6M9 12h6"/></symbol>
+    <symbol id="i-faq" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.6 2.6 0 1 1 3.8 2.3c-.9.5-1.3 1-1.3 2M12 17h.01"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-3 2a12 12 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path d="M6 10v9M6 6h.01M11 19v-9M11 13c0-4 7-4 7 0v6"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.5 1.4-4.5-2.3-6-2.8M15 21.5v-3.4a3 3 0 0 0-.8-2.3c2.8-.3 5.8-1.4 5.8-6.2a4.8 4.8 0 0 0-1.3-3.4 4.5 4.5 0 0 0-.1-3.3s-1.1-.3-3.6 1.4a12.3 12.3 0 0 0-6.4 0C6.1 2.6 5 2.9 5 2.9a4.5 4.5 0 0 0-.1 3.3 4.8 4.8 0 0 0-1.3 3.4c0 4.8 3 5.9 5.8 6.2a3 3 0 0 0-.8 2.3v3.4"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M12 11v6m-3-3 3 3 3-3"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c2 0 2-1.5 1.5-2.5S14 16 16 16h2a3 3 0 0 0 3-3c0-6-4-10-9-10z"/><path d="M8 11h.01M11 7.5h.01M16 9h.01"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="off" d="m16 9 5 6m0-6-5 6"/></symbol>
+  </svg>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+              <linearGradient id="hat" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b2b6e"/><stop offset="1" stop-color="#2c0f3d"/></linearGradient>
+  </defs></svg>
+
+  <div class="backdrop" id="backdrop" aria-hidden="true"></div>
+  <div class="flies" id="flies" aria-hidden="true"></div>
+
+  <a class="orb corner left home-link" href="#home" data-label="Home" aria-label="Home"><svg><use href="#i-home"/></svg></a>
+  <button class="orb corner right" id="sound" type="button" aria-pressed="false" data-label="Forest sounds" aria-label="Forest sounds"><svg><use href="#i-sound"/></svg></button>
+
+  <main>
+    <!-- HOME -->
+    <section class="page home" id="home" aria-label="Home">
+      <header class="title">
+        <h1>Kalaivani G</h1>
+        <p>Full Stack Developer</p>
+      </header>
+
+      <div class="stage">
+        <button type="button" id="wizard" aria-label="Tap the wizard">
+          <svg viewBox="0 0 300 420" role="img" aria-label="Cartoon wizard holding a wand">
+            <defs>
+              <linearGradient id="robe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d3150"/><stop offset="1" stop-color="#3d1230"/></linearGradient>
+              <radialGradient id="skin" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#f3c29b"/><stop offset="1" stop-color="#cd8b63"/></radialGradient>
+              <radialGradient id="spark"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#ffe27a"/><stop offset="1" stop-color="#ffe27a" stop-opacity="0"/></radialGradient>
+            </defs>
+            <ellipse cx="150" cy="386" rx="112" ry="26" fill="#160a24"/>
+            <ellipse cx="150" cy="374" rx="108" ry="24" fill="#3a2258"/>
+            <ellipse cx="150" cy="371" rx="86" ry="17" fill="none" stroke="#e8c15a" stroke-width="2" stroke-dasharray="3 9"/>
+            <g class="float">
+              <path d="M128 300v62M172 300v62" stroke="#2b3550" stroke-width="22" stroke-linecap="round"/>
+              <path d="M108 368q2-18 30-14v14zM192 368q-2-18-30-14v14z" fill="#f2efe8"/>
+              <path d="M112 176 Q150 158 188 176 L218 322 Q150 344 82 322Z" fill="url(#robe)"/>
+              <path d="M150 180v152" stroke="#e8c15a" stroke-width="7"/>
+              <path d="M84 320q66 22 132 0" fill="none" stroke="#e8c15a" stroke-width="5"/>
+              <path d="M117 184 Q84 214 98 256" fill="none" stroke="#6f2442" stroke-width="28" stroke-linecap="round"/>
+              <circle cx="102" cy="262" r="13" fill="url(#skin)"/>
+              <rect x="80" y="242" width="46" height="32" rx="4" fill="#2f6b62" transform="rotate(-12 103 258)"/>
+              <path d="M84 254 120 246" stroke="#e8c15a" stroke-width="3"/>
+              <g class="cast">
+                <path d="M184 186 Q228 200 232 238" fill="none" stroke="#6f2442" stroke-width="28" stroke-linecap="round"/>
+                <path d="M240 244 282 196" stroke="#c99b62" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="234" cy="244" r="13" fill="url(#skin)"/>
+                <circle class="twinkle" cx="284" cy="193" r="22" fill="url(#spark)"/>
+              </g>
+              <path d="M126 168q24 24 48 0l-6 22q-18 12-36 0z" fill="#e8c15a"/>
+              <circle cx="150" cy="128" r="46" fill="url(#skin)"/>
+              <path d="M104 122q4-44 46-42t46 42q-20-22-46-20t-46 20" fill="#2b1a1a"/>
+              <g class="eyes"><ellipse cx="133" cy="130" rx="7" ry="9" fill="#241418"/><ellipse cx="167" cy="130" rx="7" ry="9" fill="#241418"/><circle cx="136" cy="127" r="2.4" fill="#fff"/><circle cx="170" cy="127" r="2.4" fill="#fff"/></g>
+              <circle cx="133" cy="130" r="14" fill="none" stroke="#3b2a2a" stroke-width="2.5"/><circle cx="167" cy="130" r="14" fill="none" stroke="#3b2a2a" stroke-width="2.5"/><path d="M147 130h6" stroke="#3b2a2a" stroke-width="2.5"/>
+              <path d="M138 154q12 10 24 0" fill="none" stroke="#8a3d38" stroke-width="3.5" stroke-linecap="round"/>
+              <g class="hat">
+                <ellipse cx="150" cy="86" rx="84" ry="17" fill="url(#hat)"/>
+                <path d="M104 84 Q128 60 146 16 Q158 -4 196 10 Q174 16 176 34 Q188 66 196 84 Q150 98 104 84Z" fill="url(#hat)"/>
+                <path d="M111 76q39 14 79 0l3 9q-42 14-86 0z" fill="#e8c15a"/>
+                <path d="M150 40l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z" fill="#ffe27a"/>
+              </g>
+            </g>
+          </svg>
+        </button>
+        <p class="speech" id="speech">Welcome! Pick a charm to explore.</p>
+      </div>
+
+      <nav class="charms" aria-label="Portfolio pages">
+        <a class="orb" href="#about" data-label="About" aria-label="About" style="--x:73%;--y:33%"><svg><use href="#i-user"/></svg></a>
+        <a class="orb" href="#education" data-label="Education" aria-label="Education" style="--x:78%;--y:52%"><svg><use href="#i-book"/></svg></a>
+        <a class="orb" href="#faq" data-label="FAQ" aria-label="FAQ" style="--x:70%;--y:73%"><svg><use href="#i-faq"/></svg></a>
+        <a class="orb" href="#contact" data-label="Contact" aria-label="Contact" style="--x:34%;--y:85%"><svg><use href="#i-mail"/></svg></a>
+        <a class="orb" href="Kalaivani_G_Resume.pdf" target="_blank" data-label="Resume" aria-label="Resume" style="--x:25%;--y:69%"><svg><use href="#i-file"/></svg></a>
+        <a class="orb" href="https://www.linkedin.com/in/kalaivani-g-mca" target="_blank" rel="noopener noreferrer" data-label="LinkedIn" aria-label="LinkedIn" style="--x:22%;--y:50%"><svg><use href="#i-in"/></svg></a>
+        <a class="orb" href="tel:+919361357748" data-label="Call" aria-label="Call +91 9361357748" style="--x:27%;--y:33%"><svg><use href="#i-phone"/></svg></a>
+        <a class="orb" href="https://github.com/Kalaiavni-Govindaraju12" target="_blank" rel="noopener noreferrer" data-label="GitHub" aria-label="GitHub" style="--x:38%;--y:22%"><svg><use href="#i-github"/></svg></a>
+        <button class="orb" type="button" id="mood" data-label="Sky" aria-label="Change the sky" style="--x:62%;--y:22%"><svg><use href="#i-palette"/></svg></button>
+      </nav>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="page about" id="about" aria-label="About">
+      <div class="name-hero">
+        <svg class="big-hat" viewBox="60 -8 180 120" aria-hidden="true">
+          <ellipse cx="150" cy="86" rx="84" ry="17" fill="url(#hat)"/>
+          <path d="M104 84 Q128 60 146 16 Q158 -4 196 10 Q174 16 176 34 Q188 66 196 84 Q150 98 104 84Z" fill="url(#hat)"/>
+          <path d="M111 76q39 14 79 0l3 9q-42 14-86 0z" fill="#e8c15a"/>
+          <path d="M150 40l4 9 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z" fill="#ffe27a"/>
+        </svg>
+        <h2>Kalaivani G</h2>
+        <p class="role-line">Full Stack Developer</p>
+        <p>Scroll down to know more about me</p>
+      </div>
+
+      <div class="wrap">
+        <article class="glass reveal">
+          <h3>My story</h3>
+          <p>Software Developer with 1 year 5 months of experience building full-stack web applications using React.js, Angular, Node.js, Express.js and MongoDB. Currently developing features for an Amazon DSP application, covering REST API development and Amazon Ads API integration, BigQuery reporting, and creative and audience management. Previously built ERP, CRM, MES and Field Force Management systems, including an Ionic mobile application.</p>
+        </article>
+
+        <h3 class="heading">Experience</h3>
+        <div class="cards two">
+          <article class="glass reveal">
+            <h4>Techsavvy AI Technologies</h4>
+            <p class="role">Software Developer · Amazon DSP application</p>
+            <ul>
+              <li>Develop full-stack features for campaign, ad group, smart campaign, creative and audience management with <b>React.js</b>, <b>Node.js</b>, <b>Express.js</b> and <b>MongoDB</b>.</li>
+              <li>Build REST API endpoints and request validation, and integrate Amazon DSP and Amazon Ads API, with partial contribution to the Ads API v1 migration.</li>
+              <li>Implemented Audio Creative functionality in React.js.</li>
+              <li>Develop and optimize SQL reporting queries on <b>BigQuery</b>.</li>
+              <li>Debug, test and maintain existing workflows.</li>
+            </ul>
+            <p class="when">July 15, 2026 – Present</p>
+          </article>
+          <article class="glass reveal">
+            <h4>COO24 Technologies, Chennai</h4>
+            <p class="role">Software Developer</p>
+            <ul>
+              <li>Designed and implemented inventory, financial tracking and reporting modules for an <b>ERP</b> solution.</li>
+              <li>Developed sales tracking, lead management and customer insight tools for a <b>CRM</b>.</li>
+              <li>Built features to monitor and optimize manufacturing workflows in an <b>MES</b>.</li>
+              <li>Developed a <b>Field Force Management</b> platform and its <b>Ionic</b> mobile app.</li>
+            </ul>
+            <p class="when">July 1, 2025 – July 9, 2026</p>
+          </article>
+        </div>
+
+        <h3 class="heading">Magic toolkit</h3>
+        <ul class="dock reveal">
+          <li style="--c:#f7df1e">JavaScript</li><li style="--c:#3178c6">TypeScript</li><li style="--c:#f29111">SQL</li>
+          <li style="--c:#61dafb">React.js</li><li style="--c:#dd0031">Angular</li><li style="--c:#e34f26">HTML</li><li style="--c:#1572b6">CSS</li><li style="--c:#3880ff">Ionic</li>
+          <li style="--c:#68a063">Node.js</li><li style="--c:#bbbbbb">Express.js</li><li style="--c:#9ad1ff">RESTful APIs</li><li style="--c:#a03333">Mongoose</li>
+          <li style="--c:#47a248">MongoDB</li><li style="--c:#669df6">BigQuery</li>
+          <li style="--c:#f05032">Git</li><li style="--c:#eeeeee">GitHub</li><li style="--c:#ff6c37">Postman</li><li style="--c:#d97757">Claude</li><li style="--c:#8b7bff">GitHub Copilot</li>
+        </ul>
+
+        <h3 class="heading">Projects</h3>
+        <div class="cards two">
+          <article class="glass project reveal"><h4>Amazon DSP application</h4><p>Campaign management, Ads API integration, reporting, smart campaigns, creative and audience management.</p><p class="tag" style="--c:#f7df1e">React.js · Node.js · MongoDB · BigQuery</p></article>
+          <article class="glass project reveal"><h4>ERP system</h4><p>Inventory management, financial tracking and reporting modules for a scalable ERP solution.</p><p class="tag" style="--c:#68a063">COO24 Technologies</p></article>
+          <article class="glass project reveal"><h4>CRM system</h4><p>Sales tracking, lead management and customer insight tools.</p><p class="tag" style="--c:#61dafb">COO24 Technologies</p></article>
+          <article class="glass project reveal"><h4>MES system</h4><p>Features to monitor and optimize manufacturing workflows.</p><p class="tag" style="--c:#ff6c37">COO24 Technologies</p></article>
+          <article class="glass project reveal"><h4>Field Force Management</h4><p>Web platform and mobile app to manage field teams, track activities and streamline communication.</p><p class="tag" style="--c:#3880ff">Web · Ionic mobile</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="page education" id="education" aria-label="Education">
+      <div class="wrap narrow">
+        <h2 class="page-title">The Library</h2>
+        <p class="sub">Education</p>
+        <details class="glass">
+          <summary>Government Girls Higher Secondary School <span>10th Standard (SSLC)</span></summary>
+          <p><b>Location:</b> Bhuvanagiri<br><b>Duration:</b> June 2016 – March 2017<br><b>Score:</b> 77.2%</p>
+        </details>
+        <details class="glass">
+          <summary>Government Girls Higher Secondary School <span>12th Standard (HSC)</span></summary>
+          <p><b>Location:</b> Bhuvanagiri<br><b>Duration:</b> June 2018 – March 2019<br><b>Score:</b> 59.1%</p>
+        </details>
+        <details class="glass">
+          <summary>Krishnasamy College of Science, Arts &amp; Management for Women <span>Bachelor of Computer Applications</span></summary>
+          <p><b>Location:</b> Cuddalore<br><b>Duration:</b> 2019–2022<br><b>Score:</b> First Class, CGPA 9.7/10</p>
+        </details>
+        <details class="glass" open>
+          <summary>Krishnasamy College of Engineering &amp; Technology <span>Master of Computer Applications</span></summary>
+          <p><b>Location:</b> Cuddalore<br><b>Duration:</b> 2022–2024<br><b>Score:</b> First Class, CGPA 8.57/10</p>
+        </details>
+        <details class="glass">
+          <summary>Relevant coursework <span>Java Full Stack</span></summary>
+          <p>Java Full Stack Development</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="page faq" id="faq" aria-label="Frequently asked questions">
+      <div class="wrap narrow">
+        <h2 class="page-title">The Oracle</h2>
+        <p class="sub">Questions recruiters ask</p>
+        <details class="glass" name="faq"><summary>Who are you?</summary><p>I'm Kalaivani G, a Full Stack Developer from Chidambaram, Tamil Nadu, with 1 year 5 months of experience.</p></details>
+        <details class="glass" name="faq"><summary>What technologies do you use?</summary><p>React.js, Angular and Ionic on the front end; Node.js, Express.js and RESTful APIs on the back end; MongoDB and BigQuery for data; JavaScript, TypeScript and SQL as languages.</p></details>
+        <details class="glass" name="faq"><summary>Have you worked on real-time projects?</summary><p>Yes. I work on an Amazon DSP application at Techsavvy AI Technologies, and previously built ERP, CRM, MES and Field Force Management systems at COO24 Technologies.</p></details>
+        <details class="glass" name="faq"><summary>Which tools help you work?</summary><p>Git, GitHub, Postman, Claude and GitHub Copilot.</p></details>
+        <details class="glass" name="faq"><summary>What roles are you interested in?</summary><p>Software Developer and Full Stack Developer roles.</p></details>
+        <details class="glass" name="faq"><summary>How can I reach you?</summary><p>Use the <a href="#contact">contact page</a>, email <a href="mailto:kalaivanig12mk@gmail.com">kalaivanig12mk@gmail.com</a>, or call <a href="tel:+919361357748">+91 9361357748</a>.</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="page contact" id="contact" aria-label="Contact">
+      <div class="wrap narrow">
+        <h2 class="page-title">Summon the Developer</h2>
+        <p class="sub">Have a role or an idea? Write your message below and send it from your email app.</p>
+        <form id="form">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <button class="cast-btn" type="submit">Cast your message</button>
+          <p class="form-note" id="note" role="status"></p>
+        </form>
+        <p class="direct"><a href="mailto:kalaivanig12mk@gmail.com">kalaivanig12mk@gmail.com</a> · <a href="tel:+919361357748">+91 9361357748</a> · <a href="https://www.linkedin.com/in/kalaivani-g-mca" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/Kalaiavni-Govindaraju12" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
